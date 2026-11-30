@@ -58,7 +58,7 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-data-redis'
 
     // ── Storage (MinIO via AWS SDK S3) ────────────────────────────────────────
-    implementation 'software.amazon.awssdk:s3:2.59.7'
+    implementation 'software.amazon.awssdk:s3:2.59.12'
 
     // ── AI (Claude API HTTP 호출) ──────────────────────────────────────────────
     implementation 'com.squareup.okhttp3:okhttp:4.12.1'
